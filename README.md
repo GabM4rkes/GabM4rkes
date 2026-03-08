@@ -24,14 +24,6 @@ I enjoy understanding how systems work, solving problems, and turning ideas into
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GabM4rkes&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GabM4rkes&layout=compact&theme=tokyonight)
-
----
-
 ### 🚀 About my journey
 
 I'm still early in my development journey, but I'm consistently studying, practicing, and building projects to improve every day.
